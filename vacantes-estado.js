@@ -1,7 +1,7 @@
 // ═══════════════════════════════════════════════════════════════
 //  VACANTES ESTADO — Panel de RR.HH. 4G Architecture
 //  ⚠️  Generado automáticamente — no editar manualmente.
-//  Última actualización: 10/11/2026, 10:53:25 a. m.
+//  Última actualización: 26/11/2026, 3:58:51 p. m.
 // ═══════════════════════════════════════════════════════════════
 
 const VACANTES_ESTADO = {
@@ -11,7 +11,7 @@ const VACANTES_ESTADO = {
   "consultant-senior": false,
   "cfo": false,
   "contador-proyectos": false,
-  "arquitecto-senior": true,
+  "arquitecto-senior": false,
   "arquitecto-junior": false,
   "engineer-junior": false,
   "engineer-senior": false,
